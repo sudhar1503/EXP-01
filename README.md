@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name: Sridharan B**|  | **Reg. No.: 212225230272** |  |
+| **Name : SUDHARSAN U**|  | **Reg. No.: 212225040433** |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section: 26OD2200** | |
 
